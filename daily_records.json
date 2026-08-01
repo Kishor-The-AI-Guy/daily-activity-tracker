@@ -1,0 +1,16 @@
+[
+    {
+        "date": "2026-08-01",
+        "activity": "Learn",
+        "category": "Reading",
+        "duration": "1 hour",
+        "hours": 1.0
+    },
+    {
+        "date": "2026-08-01",
+        "activity": "Jogging",
+        "category": "Fitness",
+        "duration": "2 hour",
+        "hours": 2.0
+    }
+]
